@@ -1,0 +1,25 @@
+{
+  "pack": ".cache/reference/skills",
+  "skills": 84,
+  "listing_chars": 35968,
+  "descriptions_over_cap": 0,
+  "body_tokens": 204355,
+  "largest_bodies": [
+    [
+      "trader-memory-core",
+      6472
+    ],
+    [
+      "us-undervalued-growth-screener",
+      6427
+    ],
+    [
+      "theme-detector",
+      6010
+    ]
+  ],
+  "errors": [],
+  "budget_chars": 8000,
+  "budget_used": 4.496,
+  "fits_budget": false
+}

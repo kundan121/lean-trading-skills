@@ -1,0 +1,25 @@
+{
+  "pack": "skills",
+  "skills": 6,
+  "listing_chars": 1391,
+  "descriptions_over_cap": 0,
+  "body_tokens": 1652,
+  "largest_bodies": [
+    [
+      "backtest-check",
+      300
+    ],
+    [
+      "stock-screen",
+      294
+    ],
+    [
+      "market-regime",
+      286
+    ]
+  ],
+  "errors": [],
+  "budget_chars": 8000,
+  "budget_used": 0.174,
+  "fits_budget": true
+}

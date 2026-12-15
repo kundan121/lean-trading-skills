@@ -43,3 +43,19 @@ Owner's part: not answered in START.md. Queued in plan/OWNER_QUEUE.md. Status: o
 - Check C: pass (reference pack exists, MIT, pushed 2026-12-15).
 - Check D: open, owner's.
 - Result: GO to Phase 1 on the builder's decision allowed by START.md. The real gate is the size gate in step 2.4.
+
+## Check E
+
+Date: 2026-12-16. Reference commit 7e64ef42464868355fb5a9313ea2ea6a28e01521. CAP 1536, BUDGET 8000.
+
+The reference repository holds the same skills several times (a `skills/` folder, plugin copies and examples). Measuring the whole repository counts those copies, which inflates its cost. The fair figure uses the single `skills/` folder, so the benchmark uses `.cache/reference/skills`. Both are shown.
+
+| Measured | Skills | Listing characters | Ratio to lean pack (1391) |
+| --- | ---: | ---: | ---: |
+| Lean pack (`skills`) | 6 | 1391 | 1.0 |
+| Reference, `skills/` folder only (used) | 84 | 35968 | 25.86 |
+| Reference, whole repository (for the record) | 192 | 82723 | 59.47 |
+
+Outputs: `bench/lean.json`, `bench/reference.json`, `bench/reference-whole-repo.json`.
+
+Gate: 84 reference skills (40 or more) and ratio 25.86 (5 or more). Decision: **GO**. The whole-repository figures also give GO.

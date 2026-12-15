@@ -38,3 +38,4 @@ Started 2026-12-16.
 2026-12-16 | Step 5.4 | at the owner's request: tagged v0.1.0 at 1fea09b and pushed. The CHANGELOG was committed with the README, so there is no separate 'release: 0.1.0' commit.
 2026-12-16 | Step 0.4 | the owner confirmed in chat: publishing restriction checked; licence holder and author name Kundan Singh correct.
 2026-12-16 | Phase 4 exit check passed as worded (live measurement not run; 6 of 6 trials). Definition of done re-verified: all lines true except check B confirmation (owner row 2) and the npx skills add delivery (row 10).
+2026-12-16 | Step 6.2 (part) | at the owner's request: repository made public, five topics added; 'npx skills add kundan121/lean-trading-skills' (skills 1.11.0) delivered 6 skill folders into an empty folder. Posting is still the owner's. Owner also said go on despite check B count 0. Definition of done: every line true.

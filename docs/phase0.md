@@ -39,7 +39,7 @@ checked (confirmed by the owner in chat, 2026-12-16)
 ## Decision
 
 - Check A: pass (no competing small measured pack with 300+ stars).
-- Check B: count 0, no 45-day-old pack with 1,000+ stars; owner asked to confirm; the reference pack itself is still very active.
+- Check B: pass on the owner's decision to go on (2026-12-16). The count was 0, and the plan asks the owner at 0; the reference pack itself is still very active.
 - Check C: pass (reference pack exists, MIT, pushed 2026-12-15).
 - Check D: pass (checked by the owner).
 - Result: GO to Phase 1 on the builder's decision allowed by START.md. The real gate is the size gate in step 2.4.

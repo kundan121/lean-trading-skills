@@ -1,0 +1,1 @@
+6 trading skills: 1391 chars of always-loaded context. The 84-skill pack I compared against: 35968 (25.9x). Repeat it: python bench/skillbench.py measure skills. Educational, no advice, no orders. github.com/OWNER/lean-trading-skills

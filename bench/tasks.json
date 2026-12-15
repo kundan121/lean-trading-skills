@@ -1,0 +1,59 @@
+{
+  "note": "Pack b names are the reference skills a user would need for each task. The reasons are in bench/task-notes.md.",
+  "tasks": [
+    {
+      "task": "Is the market backdrop healthy right now?",
+      "a": [
+        "market-regime"
+      ],
+      "b": [
+        "market-breadth-analyzer"
+      ]
+    },
+    {
+      "task": "Screen my watchlist for the strongest names",
+      "a": [
+        "stock-screen"
+      ],
+      "b": [
+        "relative-strength-ranker"
+      ]
+    },
+    {
+      "task": "Read the chart of one stock",
+      "a": [
+        "chart-read"
+      ],
+      "b": [
+        "technical-analyst"
+      ]
+    },
+    {
+      "task": "How many shares should I buy?",
+      "a": [
+        "position-size"
+      ],
+      "b": [
+        "position-sizer"
+      ]
+    },
+    {
+      "task": "Does this moving-average idea hold up?",
+      "a": [
+        "backtest-check"
+      ],
+      "b": [
+        "backtest-expert"
+      ]
+    },
+    {
+      "task": "Review my trading results",
+      "a": [
+        "trade-journal"
+      ],
+      "b": [
+        "trade-performance-coach"
+      ]
+    }
+  ]
+}

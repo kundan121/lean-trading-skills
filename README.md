@@ -31,10 +31,10 @@ Live context measurement: not run. It needs paid model calls, so this README use
 ## Install
 
 ```text
-npx skills add OWNER/lean-trading-skills
+npx skills add kundan121/lean-trading-skills
 
 # or, as a Claude Code plugin from a local clone:
-git clone https://github.com/OWNER/lean-trading-skills
+git clone https://github.com/kundan121/lean-trading-skills
 claude --plugin-dir lean-trading-skills
 ```
 

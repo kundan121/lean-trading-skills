@@ -16,4 +16,4 @@ Limit: daily bars only, and backtests are long-or-flat on one file.
 
 Educational analysis, not financial advice. It never places orders.
 
-Repo: https://github.com/OWNER/lean-trading-skills
+Repo: https://github.com/kundan121/lean-trading-skills

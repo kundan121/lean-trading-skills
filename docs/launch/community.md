@@ -12,4 +12,4 @@ Honest limits: the token figures are estimates (characters divided by 4), I did 
 
 Educational analysis, not financial advice. No orders are placed.
 
-https://github.com/OWNER/lean-trading-skills
+https://github.com/kundan121/lean-trading-skills

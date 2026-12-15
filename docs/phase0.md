@@ -34,14 +34,14 @@ The repository exists and is active. Pass.
 
 ## Check D
 
-Owner's part: not answered in START.md. Queued in plan/OWNER_QUEUE.md. Status: open.
+checked (confirmed by the owner in chat, 2026-12-16)
 
 ## Decision
 
 - Check A: pass (no competing small measured pack with 300+ stars).
 - Check B: count 0, no 45-day-old pack with 1,000+ stars; owner asked to confirm; the reference pack itself is still very active.
 - Check C: pass (reference pack exists, MIT, pushed 2026-12-15).
-- Check D: open, owner's.
+- Check D: pass (checked by the owner).
 - Result: GO to Phase 1 on the builder's decision allowed by START.md. The real gate is the size gate in step 2.4.
 
 ## Check E

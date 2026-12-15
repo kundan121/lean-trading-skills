@@ -36,3 +36,4 @@ Started 2026-12-16.
 2026-12-16 | Step 5.2 | at the owner's request: created private repo kundan121/lean-trading-skills and pushed main; CI run 49662453361 success, 6 of 6 jobs. Phase 5 exit check passed.
 2026-12-16 | OWNER placeholder replaced with kundan121 in README and the three launch drafts, at the owner's request in chat. Licence-holder name (row 8) not yet confirmed.
 2026-12-16 | Step 5.4 | at the owner's request: tagged v0.1.0 at 1fea09b and pushed. The CHANGELOG was committed with the README, so there is no separate 'release: 0.1.0' commit.
+2026-12-16 | Step 0.4 | the owner confirmed in chat: publishing restriction checked; licence holder and author name Kundan Singh correct.

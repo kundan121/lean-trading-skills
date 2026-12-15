@@ -1,0 +1,11 @@
+{
+  "note": "Replace every FILL_IN with the skill names of pack B that a user would need for the task. Keep the reason for each choice in bench/task-notes.md.",
+  "tasks": [
+    {"task": "Is the market backdrop healthy right now?", "a": ["market-regime"], "b": ["FILL_IN"]},
+    {"task": "Screen my watchlist for the strongest names", "a": ["stock-screen"], "b": ["FILL_IN"]},
+    {"task": "Read the chart of one stock", "a": ["chart-read"], "b": ["FILL_IN"]},
+    {"task": "How many shares should I buy?", "a": ["position-size"], "b": ["FILL_IN"]},
+    {"task": "Does this moving-average idea hold up?", "a": ["backtest-check"], "b": ["FILL_IN"]},
+    {"task": "Review my trading results", "a": ["trade-journal"], "b": ["FILL_IN"]}
+  ]
+}

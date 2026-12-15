@@ -1,0 +1,10 @@
+# Planning files stay on this computer. They are not part of the public repository.
+/plan/
+/START.md
+/CLAUDE.md
+
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+out/

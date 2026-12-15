@@ -113,6 +113,38 @@ python bench/skillbench.py compare skills .cache/reference/skills --budget-chars
 
 The second command needs the reference pack cloned at the commit above into `.cache/reference`.
 
+## Measure your own pack
+
+Point `measure` at any folder of skills. It prints the listing size, the body tokens (estimates) and any problems. Output for this pack:
+
+```text
+python bench/skillbench.py measure skills
+{
+  "pack": "skills",
+  "skills": 6,
+  "listing_chars": 1391,
+  "descriptions_over_cap": 0,
+  "body_tokens": 1652,
+  "largest_bodies": [
+    [
+      "backtest-check",
+      300
+    ],
+    [
+      "stock-screen",
+      294
+    ],
+    [
+      "market-regime",
+      286
+    ]
+  ],
+  "errors": []
+}
+```
+
+To compare two packs, use the `compare` command shown above. If you share numbers for another pack, they can go in `bench/community.md` with the commit you measured.
+
 ## About the reference pack
 
 [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) is an MIT-licensed workflow toolkit for time-constrained individual investors. Its README says it is built around long-term investing, ETFs and dividend stocks, with disciplined swing trading as a satellite, and says it is not a signal service. It has 84 skills in its `skills/` folder at the measured commit.

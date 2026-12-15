@@ -1,5 +1,8 @@
 # NOTES
 
+CAP = 1536
+BUDGET = 8000   (derived, not documented: 1% of an assumed 200,000-token window x 4 chars per token; docs name no character fallback; owner row 4 asks to confirm)
+
 Started 2026-12-16.
 
 - 2026-12-16 Set up the working folder (steps 2-8): git init, .venv (Python 3.14.6), pytest and pyyaml installed without error, NOTES.md and docs/sources.md created, .gitignore kept as is. 29 passed. Committed 'chore: start from the tested kit'. Planning files not committed.
@@ -9,3 +12,4 @@ Started 2026-12-16.
 - 2026-12-16 Step 1.3: test edit gave 1 failed, 28 passed; sync_lib.py then 29 passed; undone with git checkout -- lib skills (tree clean).
 - 2026-12-16 Step 1.4: out/bad.csv gives "ERROR: out/bad.csv: the header must be date,open,high,low,close,volume", exit 1. Note: the plan's example file uses header "day", the script wants "date".
 - 2026-12-16 Step 1.5: out/alfa.svg written (20626 bytes), 120 candles (60 green, 60 red), blue and orange lines present. Visual check queued as owner row 3. Phase 1 exit: 29 passed, git status clean.
+- 2026-12-16 Step 2.1: CAP 1536 (documented), BUDGET 8000 (derived; docs give 1% of window, no char fallback; owner row 4). Sources in docs/sources.md.

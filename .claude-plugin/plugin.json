@@ -1,0 +1,6 @@
+{
+  "name": "lean-trading-skills",
+  "description": "Six small, tested stock-analysis skills. Educational. Never places orders.",
+  "version": "0.1.0",
+  "author": {"name": "Kundan Singh"}
+}

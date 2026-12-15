@@ -1,0 +1,45 @@
+# Phase 0: Go or no-go
+
+All searches run on 2026-12-16 with the GitHub CLI.
+
+## Check A
+
+Command: `gh search repos "QUERY" --sort stars --limit 10 --json fullName,stargazersCount,createdAt,description`
+
+- `lean trading skills`: no results.
+- `minimal trading skills`: no results.
+- `trading skills lite`: no results.
+- `skill pack benchmark`: 1 result: ababushkin/skillbench (0 stars, created 2026-06-23, "Skill pack benchmark").
+
+No repository with 300 or more stars offers a small trading skill pack with a measured comparison. Pass.
+
+## Check B
+
+Command: `gh search repos "trading skills" --sort stars --limit 30 --json fullName,stargazersCount,createdAt`
+
+Results created in the last 45 days (since 2026-11-01) with 1,000 or more stars: **0**.
+Newest results: roan-maverick/MIT-trader-skill (42 stars, 2026-11-23), AlphaGBM/alphagbm-trading-skills (165, 2026-11-11), byttrade-org/bytx-skills (83, 2026-11-18).
+The wave is older: tradermonty/claude-trading-skills has 10994 stars (created 2025-10-19), agiprolabs/claude-trading-skills 647, staskh/trading_skills 437.
+Count 0: the plan says to ask the owner. No owner was available, so this is queued in plan/OWNER_QUEUE.md. The numeric gate in step 2.4 decides.
+
+## Check C
+
+Command: `gh api repos/tradermonty/claude-trading-skills --jq ".stargazers_count, .license.spdx_id, .pushed_at"`
+
+- stars: 10994
+- licence: MIT
+- last push: 2026-12-15T19:19:27Z
+
+The repository exists and is active. Pass.
+
+## Check D
+
+Owner's part: not answered in START.md. Queued in plan/OWNER_QUEUE.md. Status: open.
+
+## Decision
+
+- Check A: pass (no competing small measured pack with 300+ stars).
+- Check B: count 0, no 45-day-old pack with 1,000+ stars; owner asked to confirm; the reference pack itself is still very active.
+- Check C: pass (reference pack exists, MIT, pushed 2026-12-15).
+- Check D: open, owner's.
+- Result: GO to Phase 1 on the builder's decision allowed by START.md. The real gate is the size gate in step 2.4.
